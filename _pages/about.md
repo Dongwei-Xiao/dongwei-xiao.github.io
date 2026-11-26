@@ -17,7 +17,7 @@ Publications
 ^ Equal contribution.
 
 ### ASPLOS 2027
-[**Finding Performance Regressions in GPU Compilers**](https://pure-oai.bham.ac.uk/ws/portalfiles/portal/326011327/accepted-paper_Dongwei_Xiao.pdf)  
+[**Finding Performance Regressions in GPU Compilers**](https://doi.org/10.1145/3845814.3850066)  
 Wai Kin Wong^, **Dongwei Xiao**^, Ping Fan Ke, Fengwei Zhang, Shuai Wang  
 *The 32nd ACM International Conference on Architectural Support for Programming Languages and Operating Systems.*  
 
@@ -68,12 +68,12 @@ Yiteng Peng, Daoyuan Wu, Zhibo Liu, **Dongwei Xiao**, Zhenlan Ji, Juergen Rahmel
 *The Network and Distributed System Security Symposium, 2025.*  
 
 ### FSE 2024 
-[**Metamorphic Testing of Secure Multi-Party Computation (MPC) Compilers**](https://doi.acm.org/?doi=3643781) [[Code](https://github.com/winnylyc/MT-MPC/)]  
+[**Metamorphic Testing of Secure Multi-Party Computation (MPC) Compilers**](https://doi.org/10.1145/3643781) [[Code](https://github.com/winnylyc/MT-MPC/)]  
 Yichen Li, **Dongwei Xiao**\*, Zhibo Liu, Qi Pang, and Shuai Wang\*  
 *The ACM International Conference on the Foundations of Software Engineering, 2024.*  
 
 ### ASE 2023 
-[**PHYFU: Fuzzing Modern Physics Simulation Engines**](https://doi.org/10.1109/ASE56229.2023.00054) [[Code](https://github.com/PhyFuzz/phyfu)]  
+[**PHYFU: Fuzzing Modern Physics Simulation Engines**](https://research.birmingham.ac.uk/files/325800555/phyfu-author-manuscript.pdf) [[Code](https://github.com/PhyFuzz/phyfu)]  
 **Dongwei Xiao**, Zhibo Liu, Shuai Wang.  
 *The 38th IEEE/ACM International Conference on Automated Software Engineering.*  
 🏆 **ACM SIGSOFT Distinguished Paper Award**
@@ -84,7 +84,7 @@ Zhibo Liu, **Dongwei Xiao**, Zongjie Li, Shuai Wang, Wei Meng
 *Proceedings of the 32nd ACM SIGSOFT International Symposium on Software Testing and Analysis.*
 
 ### ICSE 2023 
-[**Metamorphic Shader Fusion for Testing Graphics Shader Compilers**](https://doi.org/10.1109/ICSE48619.2023.00201)  
+[**Metamorphic Shader Fusion for Testing Graphics Shader Compilers**](https://research.birmingham.ac.uk/files/325800501/shader-fusion-author-manuscript.pdf)  
 **Dongwei Xiao**, Zhibo Liu, Shuai Wang  
 *Proceedings of the 45th International Conference on Software Engineering.*
 
