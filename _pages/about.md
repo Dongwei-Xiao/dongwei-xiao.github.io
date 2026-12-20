@@ -16,6 +16,16 @@ Publications
 \* Corresponding authors.  
 ^ Equal contribution.
 
+### ICSE 2027
+[**Testing and Understanding Bugs in Fully Homomorphic Encryption Frameworks**](https://arxiv.org/pdf/2606.22519)  
+Yiteng Peng, **Dongwei Xiao**, Zhibo Liu, Zhenlan Ji, Shuai Wang, Bo Li  
+*The 49th IEEE/ACM International Conference on Software Engineering, 2027.*  
+
+### ICSE 2027
+[**MeshForge: Neuro-Symbolic Program Synthesis for Batch-Editing Collision Meshes in 3D Software**](https://arxiv.org/pdf/2607.08804)  
+Gengyang Xu, **Dongwei Xiao**\*, Hengcheng Zhu\*, Yiteng Peng, Wei Meng, Shuai Wang, Shing-Chi Cheung  
+*The 49th IEEE/ACM International Conference on Software Engineering, 2027.*  
+
 ### ASPLOS 2027
 [**Finding Performance Regressions in GPU Compilers**](https://doi.org/10.1145/3845814.3850066)  
 Wai Kin Wong^, **Dongwei Xiao**^, Ping Fan Ke, Fengwei Zhang, Shuai Wang  
@@ -131,4 +141,4 @@ Technical Skills
 -->
 
 
-The latest update is in November 2026
+The latest update is in December 2026
