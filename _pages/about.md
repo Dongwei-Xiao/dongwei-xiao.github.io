@@ -83,7 +83,7 @@ Yichen Li, **Dongwei Xiao**\*, Zhibo Liu, Qi Pang, and Shuai Wang\*
 *The ACM International Conference on the Foundations of Software Engineering, 2024.*  
 
 ### ASE 2023 
-[**PHYFU: Fuzzing Modern Physics Simulation Engines**](https://research.birmingham.ac.uk/files/325800555/phyfu-author-manuscript.pdf) [[Code](https://github.com/PhyFuzz/phyfu)]  
+[**PHYFU: Fuzzing Modern Physics Simulation Engines**](https://research.birmingham.ac.uk/files/335921965/phyfu-author-manuscript.pdf) [[Code](https://github.com/PhyFuzz/phyfu)]  
 **Dongwei Xiao**, Zhibo Liu, Shuai Wang.  
 *The 38th IEEE/ACM International Conference on Automated Software Engineering.*  
 🏆 **ACM SIGSOFT Distinguished Paper Award**
@@ -94,7 +94,7 @@ Zhibo Liu, **Dongwei Xiao**, Zongjie Li, Shuai Wang, Wei Meng
 *Proceedings of the 32nd ACM SIGSOFT International Symposium on Software Testing and Analysis.*
 
 ### ICSE 2023 
-[**Metamorphic Shader Fusion for Testing Graphics Shader Compilers**](https://research.birmingham.ac.uk/files/325800501/shader-fusion-author-manuscript.pdf)  
+[**Metamorphic Shader Fusion for Testing Graphics Shader Compilers**](https://research.birmingham.ac.uk/files/335921967/shader-fusion-author-manuscript.pdf)  
 **Dongwei Xiao**, Zhibo Liu, Shuai Wang  
 *Proceedings of the 45th International Conference on Software Engineering.*
 
