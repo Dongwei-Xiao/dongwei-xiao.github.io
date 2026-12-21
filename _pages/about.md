@@ -17,12 +17,12 @@ Publications
 ^ Equal contribution.
 
 ### ICSE 2027
-[**Testing and Understanding Bugs in Fully Homomorphic Encryption Frameworks**](https://arxiv.org/pdf/2606.22519)  
+[**Testing and Understanding Bugs in Fully Homomorphic Encryption Frameworks**](https://pure-oai.bham.ac.uk/ws/portalfiles/portal/335891245/ICSE2027-9498-AAM.pdf)  
 Yiteng Peng, **Dongwei Xiao**, Zhibo Liu, Zhenlan Ji, Shuai Wang, Bo Li  
 *The 49th IEEE/ACM International Conference on Software Engineering, 2027.*  
 
 ### ICSE 2027
-[**MeshForge: Neuro-Symbolic Program Synthesis for Batch-Editing Collision Meshes in 3D Software**](https://arxiv.org/pdf/2607.08804)  
+[**MeshForge: Neuro-Symbolic Program Synthesis for Batch-Editing Collision Meshes in 3D Software**](https://pure-oai.bham.ac.uk/ws/portalfiles/portal/335891452/ICSE2027-6157-AAM.pdf)  
 Gengyang Xu, **Dongwei Xiao**\*, Hengcheng Zhu\*, Yiteng Peng, Wei Meng, Shuai Wang, Shing-Chi Cheung  
 *The 49th IEEE/ACM International Conference on Software Engineering, 2027.*  
 
